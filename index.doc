@@ -1,0 +1,17 @@
+=========
+Star Trek
+=========
+
+Aufgabe: Bewegung eines Kometen
+===============================
+:import: comet_aufgabe.py
+
+
+Aufgabe: Schiff drehen und beschleunigen
+========================================
+:import: ship_aufgabe.py
+
+Aufgabe: Torpedo abfeuern
+=========================
+:import: torpedo_aufgabe.py
+
